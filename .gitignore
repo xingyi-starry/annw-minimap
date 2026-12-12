@@ -1,0 +1,10 @@
+.deps/
+dist/
+artifacts/
+.codex-build/
+.artifacts/
+releases/
+**/bin/
+**/obj/
+*.user
+*.suo
