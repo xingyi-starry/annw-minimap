@@ -20,6 +20,7 @@ Tactical Annihilation 的独立战斗小地图插件。目标游戏版本为 **1
 
 - 游戏已有 BepInEx 5：选择 `XingyiStarry-Minimap-<版本>.zip`。
 - 首次安装：选择 `XingyiStarry-Minimap-<版本>-with-BepInEx.zip`，包含官方 Windows x64 BepInEx 5.4.23.5。
+- ANNW Mod Manager：直接从管理器安装；对应的 `XingyiStarry-Minimap-<版本>-annw.zip` 只包含插件载荷。
 
 退出游戏，将包内内容解压到 `AnnW.exe` 所在目录，重新启动并进入战斗。
 

@@ -58,9 +58,10 @@ jobs:
           $files = @(
             "releases/XingyiStarry-Minimap-$env:RELEASE_VERSION.zip",
             "releases/XingyiStarry-Minimap-$env:RELEASE_VERSION-with-BepInEx.zip",
+            "releases/XingyiStarry-Minimap-$env:RELEASE_VERSION-annw.zip",
             'releases/SHA256SUMS.txt'
           )
-          & gh release upload $tag @files --clobber
+          & gh release upload $tag @files
           if ($LASTEXITCODE -ne 0) { throw 'Release asset upload failed.' }
           & gh release edit $tag --draft=false --latest
           if ($LASTEXITCODE -ne 0) { throw 'Release publication failed.' }
