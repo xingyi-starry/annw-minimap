@@ -40,7 +40,7 @@ jobs:
         shell: pwsh
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: .\package.ps1 -GameReferencesTag game-1.0.12
+        run: .\package.ps1 -GameReferencesTag game-1.0.13
       - name: Publish GitHub release
         shell: pwsh
         env:

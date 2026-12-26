@@ -1,6 +1,6 @@
 # XingyiStarry Minimap
 
-Tactical Annihilation 的独立战斗小地图插件。目标游戏版本为 **1.0.12**，使用 **BepInEx 5**，不依赖 XingyiStarry MP、Rebalance、EarlyPatcher 或其他插件。
+Tactical Annihilation 的独立战斗小地图插件。目标游戏版本为 **1.0.13**，使用 **BepInEx 5**，不依赖 XingyiStarry MP、Rebalance、EarlyPatcher 或其他插件。
 
 ## 功能
 

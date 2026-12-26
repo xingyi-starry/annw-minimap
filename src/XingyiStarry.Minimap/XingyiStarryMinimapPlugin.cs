@@ -9,7 +9,7 @@ namespace XingyiStarry.Minimap;
 [BepInProcess("AnnW.exe")]
 public sealed class XingyiStarryMinimapPlugin : BaseUnityPlugin
 {
-    public const string PluginVersion = "1.0.0";
+    public const string PluginVersion = "1.0.1";
     private Harmony? harmony;
     private SS_ANNW_Game? pendingGame;
     private MinimapPanel? panel;

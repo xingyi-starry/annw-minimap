@@ -1,5 +1,5 @@
-XingyiStarry Minimap 1.0.0
-Tactical Annihilation 1.0.12 / Windows x64
+XingyiStarry Minimap 1.0.1
+Tactical Annihilation 1.0.13 / Windows x64
 
 安装：退出游戏，将本压缩包的全部内容解压到 AnnW.exe 所在目录。
 普通包要求先安装官方 BepInEx 5；with-BepInEx 包已包含官方 BepInEx 5.4.23.5。
